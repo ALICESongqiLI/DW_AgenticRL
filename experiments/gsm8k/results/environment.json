@@ -1,0 +1,16 @@
+{
+  "job_id": "9678884",
+  "host": "compute-node-2",
+  "python": "3.12.3 (main, May 22 2025, 21:35:13) [GCC 13.3.0]",
+  "gpu": "NVIDIA H100 NVL",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  },
+  "course_logic_sha256": "a30639758a2befaa069d344369630a27f160767124865d3d60f3f4acdd0caf84",
+  "original_execution_source_sha256": "05e7a9a7ee91491c45aa3fd67c01a2ab15bfc214a47d2bd4256418a682e934b3",
+  "publication_note": "Recorded from original cluster execution; public script has only environment/path portability edits. The original execution hash does not identify the edited public script."
+}

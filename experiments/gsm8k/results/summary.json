@@ -1,0 +1,23 @@
+{
+  "status": "GSM8K_HTC_GRPO_COMPLETED",
+  "steps": 4,
+  "effective_updates": 3,
+  "training_questions": 8,
+  "rollouts": 32,
+  "sampled_completion_tokens": 5491,
+  "optimized_completion_tokens": 4017,
+  "degenerate_groups": 3,
+  "train_reward": 0.5625,
+  "missing_boxed": 4,
+  "truncated_rollouts": 0,
+  "eval_size": 4,
+  "eval_correct_before": 4.0,
+  "eval_correct_after": 4.0,
+  "eval_truncated_before": 0,
+  "eval_truncated_after": 0,
+  "adapter_parameter_l2_change": 0.1179657978993228,
+  "checkpoint_reload_max_probability_error": 0.0,
+  "peak_gpu_allocated_gib": 5.225341320037842,
+  "elapsed_seconds": 522.9174509048462,
+  "interpretation": "Course prompt/reward and completion-only GRPO run on HTC with a different model; tiny evaluation does not establish a capability improvement"
+}

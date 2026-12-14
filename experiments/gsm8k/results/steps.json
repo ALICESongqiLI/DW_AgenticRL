@@ -1,0 +1,54 @@
+[
+  {
+    "step": 0,
+    "reward": 0.5,
+    "frac_degenerate": 1.0,
+    "avg_gen_len": 123.0,
+    "train_tokens": 0,
+    "updated": false,
+    "loss": 0.0,
+    "grad_norm": null,
+    "ratio_mean_absolute_error": null,
+    "ratio_max_absolute_error": null,
+    "seconds": 19.807394981384277
+  },
+  {
+    "step": 1,
+    "reward": 0.5,
+    "frac_degenerate": 0.0,
+    "avg_gen_len": 160.125,
+    "train_tokens": 1281,
+    "updated": true,
+    "loss": -0.00921639776788652,
+    "grad_norm": 0.13314196467399597,
+    "ratio_mean_absolute_error": 0.0011722265883035534,
+    "ratio_max_absolute_error": 0.029248952865600586,
+    "seconds": 18.8069429397583
+  },
+  {
+    "step": 2,
+    "reward": 0.375,
+    "frac_degenerate": 0.0,
+    "avg_gen_len": 255.875,
+    "train_tokens": 2047,
+    "updated": true,
+    "loss": 0.012251881882548332,
+    "grad_norm": 0.11014240980148315,
+    "ratio_mean_absolute_error": 0.001117836660330157,
+    "ratio_max_absolute_error": 0.029983997344970703,
+    "seconds": 15.852617979049683
+  },
+  {
+    "step": 3,
+    "reward": 0.875,
+    "frac_degenerate": 0.5,
+    "avg_gen_len": 147.375,
+    "train_tokens": 689,
+    "updated": true,
+    "loss": -0.12368198856711388,
+    "grad_norm": 0.12514790892601013,
+    "ratio_mean_absolute_error": 0.0012412097180702862,
+    "ratio_max_absolute_error": 0.02645564079284668,
+    "seconds": 9.531659126281738
+  }
+]

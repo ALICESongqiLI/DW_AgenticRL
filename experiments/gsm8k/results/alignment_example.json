@@ -1,0 +1,22 @@
+{
+  "prompt_length": 197,
+  "completion_length": 176,
+  "input_length": 372,
+  "first_completion_logit_index": 196,
+  "ignored_prompt_target_positions": 196,
+  "first_completion_token_ids": [
+    10061,
+    594,
+    1438,
+    1495,
+    279,
+    3491,
+    3019,
+    553,
+    3019,
+    1447,
+    16,
+    13
+  ],
+  "explanation": "Input is (prompt + completion)[:-1]. Logits at prompt_length-1 predict completion[0]. Only completion targets including EOS enter loss; prompt and padding never do."
+}
