@@ -1,0 +1,24 @@
+{"event": "start", "elapsed_seconds": 0.001977205276489258, "job_id": "9678884"}
+{"event": "imports_ready", "elapsed_seconds": 317.2377231121063}
+{"event": "model_ready", "elapsed_seconds": 357.21757197380066}
+{"event": "evaluation", "elapsed_seconds": 428.80167269706726, "phase": "before", "index": 0, "reward": 1.0, "tokens": 318}
+{"event": "evaluation", "elapsed_seconds": 433.3530032634735, "phase": "before", "index": 1, "reward": 1.0, "tokens": 166}
+{"event": "evaluation", "elapsed_seconds": 440.25300788879395, "phase": "before", "index": 2, "reward": 1.0, "tokens": 335}
+{"event": "evaluation", "elapsed_seconds": 441.8400275707245, "phase": "before", "index": 3, "reward": 1.0, "tokens": 85}
+{"event": "rollout_group", "elapsed_seconds": 455.86581230163574, "step": 0, "index": 0, "rewards": [1.0, 1.0, 1.0, 1.0], "lengths": [176, 63, 201, 124], "degenerate": true}
+{"event": "rollout_group", "elapsed_seconds": 461.6467823982239, "step": 0, "index": 1, "rewards": [0.0, 0.0, 0.0, 0.0], "lengths": [239, 163, 10, 8], "degenerate": true}
+{"event": "training_step", "elapsed_seconds": 461.6486358642578, "step": 0, "reward": 0.5, "frac_degenerate": 1.0, "avg_gen_len": 123.0, "train_tokens": 0, "updated": false, "loss": 0.0, "grad_norm": null, "ratio_mean_absolute_error": null, "ratio_max_absolute_error": null, "seconds": 19.807394981384277}
+{"event": "rollout_group", "elapsed_seconds": 465.91272473335266, "step": 1, "index": 2, "rewards": [0.0, 1.0, 0.0, 0.0], "lengths": [218, 108, 7, 196], "degenerate": false}
+{"event": "rollout_group", "elapsed_seconds": 473.4183521270752, "step": 1, "index": 3, "rewards": [1.0, 1.0, 1.0, 0.0], "lengths": [72, 243, 285, 152], "degenerate": false}
+{"event": "training_step", "elapsed_seconds": 480.4626741409302, "step": 1, "reward": 0.5, "frac_degenerate": 0.0, "avg_gen_len": 160.125, "train_tokens": 1281, "updated": true, "loss": -0.00921639776788652, "grad_norm": 0.13314196467399597, "ratio_mean_absolute_error": 0.0011722265883035534, "ratio_max_absolute_error": 0.029248952865600586, "seconds": 18.8069429397583}
+{"event": "rollout_group", "elapsed_seconds": 485.9735918045044, "step": 2, "index": 4, "rewards": [1.0, 0.0, 0.0, 0.0], "lengths": [188, 238, 82, 290], "degenerate": false}
+{"event": "rollout_group", "elapsed_seconds": 494.8783073425293, "step": 2, "index": 5, "rewards": [0.0, 0.0, 1.0, 1.0], "lengths": [300, 338, 306, 305], "degenerate": false}
+{"event": "training_step", "elapsed_seconds": 496.31753039360046, "step": 2, "reward": 0.375, "frac_degenerate": 0.0, "avg_gen_len": 255.875, "train_tokens": 2047, "updated": true, "loss": 0.012251881882548332, "grad_norm": 0.11014240980148315, "ratio_mean_absolute_error": 0.001117836660330157, "ratio_max_absolute_error": 0.029983997344970703, "seconds": 15.852617979049683}
+{"event": "rollout_group", "elapsed_seconds": 500.3179278373718, "step": 3, "index": 6, "rewards": [1.0, 1.0, 1.0, 1.0], "lengths": [122, 215, 86, 67], "degenerate": true}
+{"event": "rollout_group", "elapsed_seconds": 505.30172204971313, "step": 3, "index": 7, "rewards": [1.0, 0.0, 1.0, 1.0], "lengths": [173, 87, 163, 266], "degenerate": false}
+{"event": "training_step", "elapsed_seconds": 506.0527377128601, "step": 3, "reward": 0.875, "frac_degenerate": 0.5, "avg_gen_len": 147.375, "train_tokens": 689, "updated": true, "loss": -0.12368198856711388, "grad_norm": 0.12514790892601013, "ratio_mean_absolute_error": 0.0012412097180702862, "ratio_max_absolute_error": 0.02645564079284668, "seconds": 9.531659126281738}
+{"event": "evaluation", "elapsed_seconds": 511.59035539627075, "phase": "after", "index": 0, "reward": 1.0, "tokens": 318}
+{"event": "evaluation", "elapsed_seconds": 514.506906747818, "phase": "after", "index": 1, "reward": 1.0, "tokens": 166}
+{"event": "evaluation", "elapsed_seconds": 520.5041418075562, "phase": "after", "index": 2, "reward": 1.0, "tokens": 336}
+{"event": "evaluation", "elapsed_seconds": 521.9893364906311, "phase": "after", "index": 3, "reward": 1.0, "tokens": 85}
+{"event": "completed", "elapsed_seconds": 522.9174509048462, "status": "GSM8K_HTC_GRPO_COMPLETED", "steps": 4, "effective_updates": 3, "training_questions": 8, "rollouts": 32, "sampled_completion_tokens": 5491, "optimized_completion_tokens": 4017, "degenerate_groups": 3, "train_reward": 0.5625, "missing_boxed": 4, "truncated_rollouts": 0, "eval_size": 4, "eval_correct_before": 4.0, "eval_correct_after": 4.0, "eval_truncated_before": 0, "eval_truncated_after": 0, "adapter_parameter_l2_change": 0.1179657978993228, "checkpoint_reload_max_probability_error": 0.0, "peak_gpu_allocated_gib": 5.225341320037842, "interpretation": "Course prompt/reward and completion-only GRPO run on HTC with a different model; tiny evaluation does not establish a capability improvement"}
