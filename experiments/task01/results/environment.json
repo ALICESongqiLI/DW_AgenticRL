@@ -1,0 +1,15 @@
+{
+  "python": "3.12.3 (main, May 22 2025, 21:35:13) [GCC 13.3.0]",
+  "host": "compute-node-1",
+  "job_id": "9678574",
+  "gpu": "NVIDIA H100 PCIe",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  },
+  "original_execution_source_sha256": "1ac67834b9916994bc4dc428f0a7098a10f1e2568acd75271512cf6e7f80ef59",
+  "publication_note": "Recorded from original cluster execution; public script has only environment/path portability edits. The original execution hash does not identify the edited public script."
+}
