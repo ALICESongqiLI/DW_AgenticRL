@@ -133,7 +133,7 @@ LoRA adapter 已保存，重新加载到同一基础模型上后，第一道题�
 
 ## 8. 打卡交付说明
 
-活动页 Task01 的评审要点是“有学习笔记，发布至任一社交媒体即可”。发布后向平台提交笔记链接。本笔记已发布到 GitHub 学习仓库；活动平台打卡提交需另行完成。页面显示 Task01 截止 2026/12/15 20:00，但没有标注时区。
+活动页 Task01 的评审要点是“有学习笔记，发布至任一社交媒体即可”。发布后向平台提交笔记链接。本笔记已发布到 GitHub 学习仓库；第一阶段已于 2026-12-15 提交，提交后显示待审核。页面显示 Task01 截止 2026/12/15 20:00，但没有标注时区。
 
 如果后续发布，需将本文及希望公开的实验证据上传到自己选定的平台；本文中的本地相对路径不会自动成为公开链接。本次没有 SwanLab 在线记录链接；公开页面中未看到 Task01 必须使用 PyTRIO 或 SwanLab 的要求，若组织者另有群内说明，应再核对。
 
@@ -251,7 +251,7 @@ LoRA adapter 已保存。在同一个固定提示上，重载后的下一 token 
 - `../experiments/gsm8k/results/summary.json`、`adapter/`：完成汇总与适配器。
 - `logs/gsm8k_9678884.out`、`.err`、`slurm_9678884.txt`：执行日志与退出证据。
 
-运行脚本与课程辅助函数的本地 SHA-256 均与作业记录一致。数据来自 [OpenAI 官方 GSM8K 仓库](https://github.com/openai/grade-school-math)；课程流程对照 [GRPO 原理与代码说明](https://datawhalechina.github.io/agentic-rl-lab/experiments/grpo/)。本轮日志已保存，笔记已发布到 GitHub 学习仓库；活动平台打卡尚未提交。
+运行脚本与课程辅助函数的本地 SHA-256 均与作业记录一致。数据来自 [OpenAI 官方 GSM8K 仓库](https://github.com/openai/grade-school-math)；课程流程对照 [GRPO 原理与代码说明](https://datawhalechina.github.io/agentic-rl-lab/experiments/grpo/)。本轮日志已保存，笔记已发布到 GitHub 学习仓库；第一阶段已于 2026-12-15 提交，提交后显示待审核。
 
 
 ## 公开版本说明
