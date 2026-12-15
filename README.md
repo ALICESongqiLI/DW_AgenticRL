@@ -6,6 +6,8 @@
 
 ## 学习笔记
 
+- [Task02：GRPO 原理与代码解读](notes/Task02_GRPO原理与代码解读.md)（配套无 GPU 数学演示，适合 Windows 学习）
+
 - [Task01：从最小 GRPO 闭环到 GSM8K 完整回答训练](notes/Task01_学习笔记.md)
 - [结合 Betty 钱包题的一条真实回答，逐步理解 reward、advantage、token mask 和 loss](notes/GSM8K_真实回答代码导读.md)
 
@@ -58,6 +60,6 @@ sbatch run.sbatch
 - 服务器用户名、节点名及内部路径已去除或替换。
 - 公开训练脚本只调整了环境/路径入口，尚未在新的环境中重新运行；结果中的 `original_execution_source_sha256` 是原始集群脚本的来源记录，不是公开修改版的哈希。
 - 不将训练 reward 曲线当作测试准确率，不将 4 道测试题的结果当作完整 GSM8K 基准成绩。
-- 打卡笔记已公开，活动平台的链接提交需另行完成。
+- Task01 已于 2026-12-15 提交平台，提交后显示待审核；Task02 学习材料已公开，尚未提交。
 
 课程代码和数据来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
