@@ -1,0 +1,128 @@
+{
+  "kind": "SYNTHETIC_MATH_ILLUSTRATION_NOT_MODEL_TRAINING",
+  "groups": [
+    {
+      "rewards": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "mean": 0.25,
+      "population_std": 0.4330127018922193,
+      "centered_advantages": [
+        -0.25,
+        0.75,
+        -0.25,
+        -0.25
+      ],
+      "standardized_advantages": [
+        -0.5773502691896258,
+        1.7320508075688774,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ]
+    },
+    {
+      "rewards": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mean": 1.0,
+      "population_std": 0.0,
+      "centered_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "standardized_advantages": null
+    },
+    {
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean": 0.0,
+      "population_std": 0.0,
+      "centered_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "standardized_advantages": null
+    },
+    {
+      "rewards": [
+        1
+      ],
+      "mean": 1.0,
+      "population_std": 0.0,
+      "centered_advantages": [
+        0.0
+      ],
+      "standardized_advantages": null
+    }
+  ],
+  "zero_loss_nonzero_gradient": {
+    "fixed_rollout_actions": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "fixed_old_action_probabilities": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "loss_before": -0.0,
+    "finite_difference_gradient": -0.24999999999192332,
+    "analytic_gradient": -0.25,
+    "scalar_sgd_learning_rate": 0.1,
+    "theta_before": 0.0,
+    "theta_after": 0.024999999999192335,
+    "correct_action_probability_before": 0.5,
+    "correct_action_probability_after": 0.5062496744993086
+  },
+  "gradient_coefficient_examples": [
+    {
+      "ratio": 5.0,
+      "advantage": 1.0,
+      "importance_sampling": 5.0,
+      "ppo": 0.0,
+      "cispo": 4.0
+    },
+    {
+      "ratio": 0.5,
+      "advantage": -1.0,
+      "importance_sampling": -0.5,
+      "ppo": 0.0,
+      "cispo": -0.5
+    },
+    {
+      "ratio": 2.0,
+      "advantage": -1.0,
+      "importance_sampling": -2.0,
+      "ppo": -2.0,
+      "cispo": -2.0
+    }
+  ],
+  "conventions": {
+    "coefficient": "d maximized objective / d current_logprob; loss gradient has opposite sign",
+    "ppo_epsilon": "0.2 for teaching; not a claim about PyTRIO defaults",
+    "cispo_bounds": [
+      0.0,
+      4.0
+    ],
+    "cispo": "stop_gradient(clipped_ratio) * current_logprob * advantage",
+    "standardization": "population standard deviation; all-equal group yields null, not division by zero",
+    "limitation": "Fixed binary synthetic rollout and scalar SGD only; no performance comparison or training claim"
+  }
+}
