@@ -47,12 +47,12 @@
   "eval_decoding": "greedy",
   "data_sources": {
     "train": {
-      "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math<LOCAL_PATH>",
+      "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
       "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
       "rows": 7473
     },
     "test": {
-      "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math<LOCAL_PATH>",
+      "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
       "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
       "rows": 1319
     }
@@ -62,5 +62,6 @@
     "Tiny fixed test subset is a smoke check, not benchmark accuracy",
     "No critic, reference KL, PPO clipping, or standard-deviation normalization",
     "Native token reduction explicitly defined; not verified identical to PyTRIO"
-  ]
+  ],
+  "publication_correction": "Restored official dataset URLs after publication path redaction accidentally replaced the /data/ URL segment. Dataset hashes and all experimental values are unchanged."
 }
