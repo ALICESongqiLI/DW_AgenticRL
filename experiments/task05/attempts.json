@@ -1,0 +1,38 @@
+{
+  "incomplete_attempts": [
+    {
+      "job_id": "9741528",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 673,
+      "updates": 0,
+      "reason": "Tokenizer Encoding object was passed where integer token IDs were expected"
+    },
+    {
+      "job_id": "9741637",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 1000,
+      "updates": 1,
+      "reason": "Step logging had a duplicate seconds keyword; full evaluation and reload did not complete"
+    },
+    {
+      "job_id": "9741944",
+      "state": "FAILED",
+      "exit_code": "1:0",
+      "elapsed_seconds": 880,
+      "updates": 0,
+      "reason": "BF16 rollout versus recomputed logprob max discrepancy 0.16270238161087036 exceeded the 0.15 check"
+    }
+  ],
+  "final_attempt": {
+    "job_id": "9742169",
+    "state": "COMPLETED",
+    "weight_dtype": "torch.float16",
+    "exit_code": "0:0",
+    "elapsed_seconds": 987,
+    "updates": 4
+  },
+  "note": "Failed/incomplete attempts are not reported as a completed OPD experiment. Source and precision changed while fixing the pipeline. Queue time is not included in elapsed walltimes.",
+  "all_attempts_allocated_wall_seconds": 3540
+}

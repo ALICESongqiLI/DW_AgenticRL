@@ -1,0 +1,11 @@
+{
+  "student": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher": "Qwen/Qwen2.5-7B-Instruct",
+  "tokenizer_json_sha256_both": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "raw_vocab_equal": true,
+  "added_tokens_equal": true,
+  "chat_template_equal": true,
+  "tokenizer_entries": 151665,
+  "student_output_head_size": 151936,
+  "teacher_output_head_size": 152064
+}
