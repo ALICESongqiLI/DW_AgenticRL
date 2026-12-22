@@ -1,0 +1,49 @@
+{
+  "student_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher_model": "Qwen/Qwen2.5-7B-Instruct",
+  "seed": 42,
+  "steps": 4,
+  "train_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "eval_indices": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "dataset": "official GSM8K; train question only; answers only in evaluation",
+  "dataset_sha256": {
+    "train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "max_tokens": 256,
+  "temperature": 1,
+  "top_p": 1,
+  "top_k": 0,
+  "group_size": 1,
+  "secondary_eval_max_tokens": 512,
+  "secondary_eval_reason": "Exploratory cap diagnostic added after incomplete run showed truncation; not an independent benchmark",
+  "beta": 1.0,
+  "learning_rate": 4e-05,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "weight_dtype": "torch.float16",
+  "loss": "negative mean(exp(current_lp-old_lp)*detached(teacher_lp-old_lp))",
+  "source_sha256": "bc14f5a9e18c89b43375f27f96ef45ccb32c7ff5b5ce1eeb1c9ac048ef6bfbd9",
+  "tokenizer_vocab_compatible": true,
+  "tokenizer_special_tokens_compatible": true,
+  "tokenizer_chat_template_identical": true,
+  "model_revisions": {
+    "student": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "teacher": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "limitations": [
+    "Native adaptation, not course default models/backend/dataset",
+    "Four steps and four test questions are pipeline checks, not a benchmark",
+    "Local sampled token advantages, no full-sequence KL-gradient equivalence claim"
+  ]
+}

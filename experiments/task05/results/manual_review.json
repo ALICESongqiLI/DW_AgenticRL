@@ -1,0 +1,11 @@
+{
+  "original_scores_unchanged": true,
+  "primary_256": "All 12 student-before, student-after and teacher responses reached the generation cap without a boxed answer. These are not 12 independently established mathematical errors.",
+  "secondary_512": [
+    {"index":4,"target":"20","student_before":"20","student_after":"80","teacher":"20","review":"Student after training incorrectly doubled the daily feed requirement to 120 cups, then subtracted 15 and 25. This is a substantive reasoning error, not just formatting."},
+    {"index":5,"target":"64","student_before":null,"student_after":null,"teacher":"64","review":"Both student responses were truncated at 512 tokens and treated successive prices as a geometric series. The intended pricing is 8 pairs at 5+3 dollars per pair. Truncation and visible reasoning error coexist."},
+    {"index":6,"target":"260","student_before":"260","student_after":"260","teacher":"260","review":"All three completed with the correct boxed final number."},
+    {"index":7,"target":"160","student_before":"120","student_after":"120","teacher":"120","review":"The download restarts from the beginning: 40 minutes before restart + 20 minute update + 100 minute full download = 160. Teacher incorrectly treated it as downloading only the remaining 120GB. This test question did not participate in training; shared wrong answers do not demonstrate causal transfer from teacher to student."}
+  ],
+  "reviewed_training_case":{"step":0,"question":"Natalia sold 48 clips in April and half as many in May","generated_boxed_answer":"72","manual_final_number_correct":true,"note":"This manual check was not used in the OPD loss. Several answer-digit advantages are close to zero, while formatting and wording tokens have larger advantages."}
+}

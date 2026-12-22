@@ -1,0 +1,9 @@
+{
+  "python": "3.12.3",
+  "saved_adapter_tensor_dtypes": ["F32"],
+  "inspection": "Python --version in the same prepared environment; safetensors header only, without changing weights",
+  "physical_gpu": "NVIDIA H100 PCIe",
+  "gpu_memory_mib_from_nvidia_smi": 81559,
+  "slurm_gres_label": "a100",
+  "note": "The scheduler resource label differs from the GPU physically detected by nvidia-smi and Torch."
+}

@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "steps": 4,
+  "completion_tokens": 892,
+  "before_correct": 0,
+  "after_correct": 0,
+  "teacher_correct": 0,
+  "eval_count": 4,
+  "secondary_512": {
+    "before_correct": 2,
+    "after_correct": 1,
+    "teacher_correct": 3
+  },
+  "zero_beta_control_grad_norm": 0.0,
+  "student_adapter_delta_l2": 0.1494681949553028,
+  "teacher_gradients_absent": true,
+  "reload_next_token_probability_max_abs_error": 0.0,
+  "fixed_first_token_exact_kl_before": [
+    1.138395071029663,
+    1.5950820446014404,
+    1.0171045064926147,
+    0.884584903717041
+  ],
+  "fixed_first_token_exact_kl_after": [
+    1.1921136379241943,
+    1.629296064376831,
+    1.0261117219924927,
+    0.8903472423553467
+  ],
+  "max_allocated_gib": 18.487396717071533,
+  "seconds": 330.7807912826538
+}
