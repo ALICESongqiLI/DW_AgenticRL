@@ -1,0 +1,57 @@
+{
+  "kind": "synthetic arithmetic only; no model training",
+  "student_probabilities_on_selected_tokens": [
+    0.2,
+    0.6,
+    0.5
+  ],
+  "teacher_probabilities_on_same_tokens": [
+    0.4,
+    0.3,
+    0.5
+  ],
+  "advantages_beta_1": [
+    0.6931471805599453,
+    -0.6931471805599454,
+    0.0
+  ],
+  "aligned_datum": {
+    "input_ids": [
+      101,
+      102,
+      103,
+      201,
+      202
+    ],
+    "target_ids": [
+      0,
+      0,
+      201,
+      202,
+      203
+    ],
+    "old_logprobs": [
+      0.0,
+      0.0,
+      -1.6094379124341003,
+      -0.5108256237659907,
+      -0.6931471805599453
+    ],
+    "advantages": [
+      0.0,
+      0.0,
+      0.6931471805599453,
+      -0.6931471805599454,
+      0.0
+    ]
+  },
+  "loss_at_current_equals_old": 3.700743415417188e-17,
+  "d_loss_d_current_selected_logprob": [
+    -0.23104906018664842,
+    0.23104906018664848,
+    -0.0
+  ],
+  "finite_difference_max_error": 6.119549311733863e-12,
+  "normalized_two_action_reverse_kl": 0.19274475702175753,
+  "negative_single_sample_log_ratio": -0.916290731874155
+}
