@@ -6,6 +6,8 @@
 
 ## 学习笔记
 
+- [Task06：学习复盘与 Search-R1 拓展](notes/Task06_学习复盘与Search-R1拓展.md)（课程回顾、代码解读与标准库合成轨迹演示）
+
 - [Task05：General OPD 训练实战与对比分析](notes/Task05_General_OPD训练实战与对比分析.md)（4次真实更新、892 tokens、重载验证与负结果分析）
 - [Task04：General OPD 原理与代码解读](notes/Task04_General_OPD原理与代码解读.md)（配套可运行数学演示）
 
@@ -66,6 +68,6 @@ sbatch run.sbatch
 - 服务器用户名、节点名及内部路径已去除或替换。
 - 公开训练脚本只调整了环境/路径入口，尚未在新的环境中重新运行；结果中的 `original_execution_source_sha256` 是原始集群脚本的来源记录，不是公开修改版的哈希。
 - 不将训练 reward 曲线当作测试准确率，不将 4 道测试题的结果当作完整 GSM8K 基准成绩。
-- 平台最近核对：Task01、Task02 已通过；Task03 已补交、待审核；Task04 已正常提交、待审核。Task05 实验、笔记和可复算结果已整理，平台提交与审核状态以活动页面为准。
+- 平台最近核对：Task01、Task02 已通过；Task03 已补交、待审核；Task04 已正常提交、待审核。Task05 已正常提交、待审核；Task06 材料已完成，提交与审核状态以活动页面为准。
 
 课程代码和数据来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
