@@ -1,0 +1,102 @@
+{
+  "kind": "Synthetic field and arithmetic exercise; no search, model or parameter update",
+  "scripted_final_texts": [
+    "Answer: The France.",
+    "Answer: Spain",
+    "France",
+    "Answer: France"
+  ],
+  "rewards": [
+    1.0,
+    0.0,
+    -0.1,
+    1.0
+  ],
+  "group_mean_reward": 0.475,
+  "advantages": [
+    0.525,
+    -0.475,
+    -0.575,
+    0.525
+  ],
+  "equal_reward_group_advantages": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "duplicate_answer_reward": -0.1,
+  "input_ids": [
+    101,
+    102,
+    103,
+    201,
+    202,
+    301,
+    302,
+    303,
+    104,
+    203,
+    204
+  ],
+  "target_ids": [
+    102,
+    103,
+    201,
+    202,
+    301,
+    302,
+    303,
+    104,
+    203,
+    204,
+    205
+  ],
+  "old_logprobs": [
+    0.0,
+    0.0,
+    -0.5,
+    -0.7,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.2,
+    -0.4,
+    -0.1
+  ],
+  "padded_advantages": [
+    0.0,
+    0.0,
+    0.525,
+    0.525,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.525,
+    0.525,
+    0.525
+  ],
+  "generated_token_mask": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "generated_tokens": 5,
+  "shifted_positions": 11,
+  "zero_advantage_still_has_five_generated_tokens": true,
+  "rejected_invalid_prefix": "第 2 个 assistant turn 的 prompt 不是已有轨迹的前缀扩展，无法安全对齐采样 logprob",
+  "teaching_loss_numerator": -2.625,
+  "teaching_assistant_token_mean": -0.525,
+  "teaching_all_position_mean": -0.23863636363636365,
+  "reduction_note": "Two explicit teaching denominators; neither asserts PyTRIO SDK reduction"
+}

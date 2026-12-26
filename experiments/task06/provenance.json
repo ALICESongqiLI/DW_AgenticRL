@@ -1,0 +1,11 @@
+{
+  "course_commit": "6065110c457832bf37b2a205c89cabba9bffb7b7",
+  "license": "Apache-2.0",
+  "build_datum_function_ast_equal": true,
+  "modifications": "Added source notice and postponed annotations for Python 3.9. Containers replaced only by demo stubs; no SDK training performed.",
+  "sources": {
+    "train.py": "79d5abffcac930013a534029137f7a216869604cdf544be79b8446d0744fd21b",
+    "reward.py": "34f926f95ffd5c19ddaf9bec6dea9b3de7095ce0117b56541005b7a41e6580ce"
+  },
+  "reward_functions_ast_equal": true
+}
